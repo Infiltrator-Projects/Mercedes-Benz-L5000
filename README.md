@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz L 5000](previewimage.png)
 
+## History
+
+In 1949 the Gaggenau works introduced the **L 5000**, a development of the L 4500 that had kept the factory’s heavy truck line going through the immediate post-war years. The new five-tonner gave its driver a better equipped steel cab. Its long bonnet housed a large, slow-running six-cylinder diesel.
+
+A second change came in 1952. The bonnet acquired the rounded contours of the newer Mercedes-Benz lorries and the revised 7.3-litre OM 67/8 delivered 120 PS. Both generations appear in this collection.
+
+The chassis found particularly varied employment with German municipalities. A refuse collector needed room for loading equipment behind the cab, a street sprinkler carried much of its weight in water, and a turntable ladder placed a concentrated load on the frame. Alongside those specialist bodies, the platform lorries and tractor units illustrate the everyday freight work for which the L 5000 was built.
+
 ## Installation
 
 1. [Download 900005000.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-L5000/raw/refs/heads/main/production/900005000.zip).
