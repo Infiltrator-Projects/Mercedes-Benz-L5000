@@ -1,0 +1,393 @@
+{
+  "pack": "L5000",
+  "id": "900005000",
+  "repo": "Mercedes-Benz-L5000",
+  "vehicles": {
+    "l5000_46": {
+      "name": "Mercedes-Benz L 5000/46 - Flatbed (1949)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 5000/46 - Flatbed (1949)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 66",
+        "$MOVEMENT_POWER_KW 88.3",
+        "$MOVEMENT_EMPTY_WEIGHT 5.400",
+        "$AVAILABLE 1949 1952",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_VISUALIZATION",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.2734 -1.4770",
+        "0.9785 0.4800 1.0923",
+        "max",
+        "0.0000 1.2834 -1.4770",
+        "0.9785 0.5900 1.0923",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -1.0930 1.2704 0.8730",
+        "max 1.0930 1.2704 -3.8270"
+      ],
+      "count": 4,
+      "speed": 66.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1,
+        2
+      ]
+    },
+    "l5000_tilt": {
+      "name": "Mercedes-Benz L 5000/46 - Canvas Truck",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 5000/46 - Canvas Truck\"",
+        "$COST_USD 1",
+        "$FAMILY 900005000/l5000_46",
+        "$MOVEMENT_SPEED 66",
+        "$MOVEMENT_POWER_KW 88.3",
+        "$MOVEMENT_EMPTY_WEIGHT 5.550",
+        "$AVAILABLE 1949 1952",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 4.9"
+      ],
+      "count": 4,
+      "speed": 66.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1,
+        2
+      ]
+    },
+    "l5000_k": {
+      "name": "Mercedes-Benz L 5000 K - Tipper (1949)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 5000 K - Tipper (1949)\"",
+        "$COST_USD 1",
+        "$FAMILY 900005000/l5000_46",
+        "$MOVEMENT_SPEED 66",
+        "$MOVEMENT_POWER_KW 88.3",
+        "$MOVEMENT_EMPTY_WEIGHT 5.800",
+        "$AVAILABLE 1949 1952",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_GRAVEL",
+        "$RESOURCE_CAPACITY 4.65",
+        "$DUMPER_DECK_PIVOT",
+        "deck",
+        "0.0000 1.1624 -3.4740",
+        "$RESOURCE_VISUALIZATION",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.2734 -1.4770",
+        "0.5969 1.0000 0.7497",
+        "max",
+        "0.0000 1.9110 -1.4770",
+        "0.9785 0.8600 1.0131"
+      ],
+      "count": 4,
+      "speed": 66.0,
+      "siren": false,
+      "paint": [
+        6,
+        0,
+        1,
+        2
+      ]
+    },
+    "l5000_sa": {
+      "name": "Mercedes-Benz L 5000 Sa - Platform Semi",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 5000 Sa - Platform Semi\"",
+        "$COST_USD 1",
+        "$FAMILY 900005000/l5000_46",
+        "$MOVEMENT_SPEED 66",
+        "$MOVEMENT_POWER_KW 88.3",
+        "$MOVEMENT_EMPTY_WEIGHT 8.100",
+        "$AVAILABLE 1949 1952",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 10",
+        "$JOINT joint.nmf 1.73 0.78",
+        "$LODJOINT1 lod_joint.nmf",
+        "$RESOURCE_VISUALIZATION_JOINT",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.4644 0.0220",
+        "0.9785 0.4800 1.5900",
+        "max",
+        "0.0000 1.4920 0.0220",
+        "0.9785 0.5900 1.5900"
+      ],
+      "count": 4,
+      "speed": 66.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1,
+        2
+      ]
+    },
+    "l5000_dl32": {
+      "name": "Mercedes-Benz L 5000 - Metz DL 32 Marburg",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 5000 - Metz DL 32 Marburg\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 66",
+        "$MOVEMENT_POWER_KW 88.3",
+        "$MOVEMENT_EMPTY_WEIGHT 9.300",
+        "$AVAILABLE 1950 1950",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$SKILL_FIRETRUCK 19"
+      ],
+      "count": 1,
+      "speed": 66.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    },
+    "l5000_m": {
+      "name": "Mercedes-Benz L 5000 M - KUKA 10 m3",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 5000 M - KUKA 10 m3\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 66",
+        "$MOVEMENT_POWER_KW 88.3",
+        "$MOVEMENT_EMPTY_WEIGHT 7.050",
+        "$AVAILABLE 1951 1952",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_WASTE",
+        "$RESOURCE_CAPACITY 3.4",
+        "$SKILL_WASTE_CONTAINER_SMALL 1"
+      ],
+      "count": 3,
+      "speed": 66.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1
+      ]
+    },
+    "l5000_ko": {
+      "name": "Mercedes-Benz L 5000 KO - Haller Water Sprayer",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 5000 KO - Haller Water Sprayer\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 62",
+        "$MOVEMENT_POWER_KW 88.3",
+        "$MOVEMENT_EMPTY_WEIGHT 6.050",
+        "$AVAILABLE 1952 1952",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_WATER",
+        "$RESOURCE_CAPACITY 4.4"
+      ],
+      "count": 2,
+      "speed": 62.0,
+      "siren": false,
+      "paint": [
+        6,
+        0
+      ]
+    },
+    "l5000_52": {
+      "name": "Mercedes-Benz L 5000/46 - Flatbed (1952)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 5000/46 - Flatbed (1952)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 62",
+        "$MOVEMENT_POWER_KW 88.3",
+        "$MOVEMENT_EMPTY_WEIGHT 5.550",
+        "$AVAILABLE 1952 1953",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_VISUALIZATION",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.2734 -1.4770",
+        "0.9785 0.4800 1.1149",
+        "max",
+        "0.0000 1.2834 -1.4770",
+        "0.9785 0.5900 1.1149",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -1.0930 1.2704 0.8730",
+        "max 1.0930 1.2704 -3.8270"
+      ],
+      "count": 4,
+      "speed": 62.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1,
+        2
+      ]
+    },
+    "l5000_k52": {
+      "name": "Mercedes-Benz L 5000 K - Tipper (1952)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 5000 K - Tipper (1952)\"",
+        "$COST_USD 1",
+        "$FAMILY 900005000/l5000_52",
+        "$MOVEMENT_SPEED 62",
+        "$MOVEMENT_POWER_KW 88.3",
+        "$MOVEMENT_EMPTY_WEIGHT 5.950",
+        "$AVAILABLE 1952 1953",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_GRAVEL",
+        "$RESOURCE_CAPACITY 4.9",
+        "$DUMPER_DECK_PIVOT",
+        "deck",
+        "0.0000 1.1624 -3.4740",
+        "$RESOURCE_VISUALIZATION",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.2734 -1.4770",
+        "0.5969 1.0000 0.7497",
+        "max",
+        "0.0000 1.9110 -1.4770",
+        "0.9785 0.8600 1.0131"
+      ],
+      "count": 4,
+      "speed": 62.0,
+      "siren": false,
+      "paint": [
+        6,
+        0,
+        1,
+        2
+      ]
+    },
+    "l5000_sa52": {
+      "name": "Mercedes-Benz L 5000 Sa - Platform Semi (1952)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 5000 Sa - Platform Semi (1952)\"",
+        "$COST_USD 1",
+        "$FAMILY 900005000/l5000_52",
+        "$MOVEMENT_SPEED 62",
+        "$MOVEMENT_POWER_KW 88.3",
+        "$MOVEMENT_EMPTY_WEIGHT 8.600",
+        "$AVAILABLE 1952 1953",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 12",
+        "$JOINT joint.nmf 1.73 0.78",
+        "$LODJOINT1 lod_joint.nmf",
+        "$RESOURCE_VISUALIZATION_JOINT",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.4644 0.0220",
+        "0.9785 0.4800 1.7258",
+        "max",
+        "0.0000 1.4920 0.0220",
+        "0.9785 0.5900 1.7258"
+      ],
+      "count": 4,
+      "speed": 62.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1,
+        2
+      ]
+    },
+    "l5000_box": {
+      "name": "Mercedes-Benz L 5000/46 - Parcel Van",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 5000/46 - Parcel Van\"",
+        "$COST_USD 1",
+        "$FAMILY 900005000/l5000_52",
+        "$MOVEMENT_SPEED 62",
+        "$MOVEMENT_POWER_KW 88.3",
+        "$MOVEMENT_EMPTY_WEIGHT 6.350",
+        "$AVAILABLE 1952 1953",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 4.35"
+      ],
+      "count": 4,
+      "speed": 62.0,
+      "siren": false,
+      "paint": [
+        3,
+        0,
+        1,
+        2
+      ]
+    },
+    "lf5000_tlf25": {
+      "name": "Mercedes-Benz LF 5000 - TLF 25/32 Scholven",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz LF 5000 - TLF 25/32 Scholven\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 62",
+        "$MOVEMENT_POWER_KW 88.3",
+        "$MOVEMENT_EMPTY_WEIGHT 8.150",
+        "$AVAILABLE 1953 1953",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$SKILL_FIRETRUCK 23"
+      ],
+      "count": 1,
+      "speed": 62.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    }
+  },
+  "tags": [
+    "3",
+    "4"
+  ],
+  "title": "Mercedes-Benz L 5000",
+  "note": "Bonneted freight and municipal vehicles. The separate load bodies include platforms, closed cargo bodies, articulated combinations and tipping decks. Fire appliances carry roof equipment and separate blue beacons.",
+  "gears": 5,
+  "rpm": 22
+}
