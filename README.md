@@ -14,8 +14,8 @@ The chassis found particularly varied employment with German municipalities. A r
 
 ## Installation
 
-1. [Download 900005000.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-L5000/raw/refs/heads/main/production/900005000.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900005000.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-L5000/raw/refs/heads/main/production/900005000.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900005000/workshopconfig.ini`.
 
 ## Vehicles
