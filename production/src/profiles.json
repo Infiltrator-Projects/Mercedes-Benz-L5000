@@ -17,29 +17,33 @@
   "profiles": {
     "l5000": {
       "side": [
-        85,
-        65,
-        6,
+        99,
+        79,
+        43,
+        75,
+        58,
+        62,
         61,
-        12,
-        35,
-        52,
-        32,
-        61,
-        18,
-        70,
-        16,
-        97,
-        17,
-        104,
-        33,
-        230,
-        38,
-        235,
-        56
+        47,
+        72,
+        45,
+        79,
+        30,
+        87,
+        25,
+        112,
+        24,
+        128,
+        29,
+        133,
+        57,
+        193,
+        60,
+        196,
+        74
       ],
       "references": [
-        "https://www.conradantiquario.de/content/model/wiking/verglast/wiking-430-10.html"
+        "https://truckinfocus.com/image-archive/mercedes-l-5000-from-1949-to-1953-4543"
       ]
     }
   }
